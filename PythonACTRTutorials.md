@@ -11,19 +11,24 @@ Here is a link to instructions on how to install Python: https://realpython.com/
 <details>
   <summary>Installing Python</summary>
   
-  On Windows you can check to see if you have the right version or Python by going to the command prompt and typing 'python --version'
+  On Windows you can check to see if you have the right version or Python by going to the command prompt and typing 'python --version'. See below for how to get a windows command prompt.
 
   If the version is 2, you should upgrade to version 3. 
 
   If you go to the Python Windows download page, you can install the windows installer. You might have to restart the computer to get it to take. 
 </details>
 
-Once Python 3 is installed, go to a command line. The way you do this differs depending on whether you are on Windows or a Mac. 
+Once Python 3 is installed, go to a command line. 
 
-To do this on a **Mac**, press command-space and type "terminal." Hit Enter. 
+<details>
+  <summary>Get a Command Line on a Mac</summary>
+  press command-space and type "terminal." Hit Enter. 
+</details>
 
-
-On **Windows**, hit the windows button and type cmd. Then start that application. 
+<details>
+  <summary>Get a Command Line on Windows</summary>
+  On **Windows**, hit the windows button and type cmd. Then start the application Command Prompt. 
+</details>
 
 This will open a command line. 
 Type `pip python_actr`
