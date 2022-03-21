@@ -6,14 +6,14 @@ https://sites.google.com/view/ccmr
 ## Installing Python ACT-R on Your Computer
 
 Install Python on your system (Python is a programming language). Make sure it's Python 3. 
+Here is a link to instructions on how to install Python: https://realpython.com/installing-python/
 
-Go to a command line. 
+Once Python 3 is installed, go to a command line. The way you do this differs depending on whether you are on Windows or a Mac. 
 
-To do this on a Mac, press command-space and type "terminal."
-Hit Enter. 
+To do this on a **Mac**, press command-space and type "terminal." Hit Enter. 
 
 
-On Windows, hit the windows button and type cmd. Then start that application. 
+On **Windows**, hit the windows button and type cmd. Then start that application. 
 
 This will open a command line. 
 Type pip pythonactr
