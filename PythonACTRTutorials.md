@@ -5,3 +5,4 @@ https://sites.google.com/view/ccmr
 
 ## Installing Python ACT-R on Your Computer
 
+(coming soon)
