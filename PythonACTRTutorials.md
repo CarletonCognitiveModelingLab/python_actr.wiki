@@ -16,6 +16,6 @@ To do this on a **Mac**, press command-space and type "terminal." Hit Enter.
 On **Windows**, hit the windows button and type cmd. Then start that application. 
 
 This will open a command line. 
-Type `pip pythonactr`
+Type `pip python_actr`
 
-If that doesn't work, try `pip3 pythonactr`
+If that doesn't work, try `pip3 python_actr`
