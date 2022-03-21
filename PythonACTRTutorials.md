@@ -30,6 +30,11 @@ Once Python 3 is installed, go to a command line.
   On **Windows**, hit the windows button and type `cmd`. Then start the application Command Prompt. 
 </details>
 
+<details>
+  <summary>Get a Command Line on Linux</summary>
+  On Ubuntu and many other systems, there is a small terminal icon on the left side of the screen for you to click. If that doesn't work you can try Cntl+Alt+t 
+</details>
+
 This will open a command line. 
 Type `pip python_actr`
 
