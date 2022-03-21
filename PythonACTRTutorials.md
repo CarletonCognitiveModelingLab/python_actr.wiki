@@ -13,7 +13,9 @@ Here is a link to instructions on how to install Python: https://realpython.com/
   
   On Windows you can check to see if you have the right version or Python by going to the command prompt and typing 'python --version'
 
-  If the version is 2, you should upgrade to version 3.
+  If the version is 2, you should upgrade to version 3. 
+
+  If you go to the Python Windows download page, you can install the windows installer. You might have to restart the computer to get it to take. 
 </details>
 
 Once Python 3 is installed, go to a command line. The way you do this differs depending on whether you are on Windows or a Mac. 
