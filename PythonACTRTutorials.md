@@ -22,12 +22,12 @@ Once Python 3 is installed, go to a command line.
 
 <details>
   <summary>Get a Command Line on a Mac</summary>
-  press command-space and type "terminal." Hit Enter. 
+  press command-space and type `terminal` Hit Enter. 
 </details>
 
 <details>
   <summary>Get a Command Line on Windows</summary>
-  On **Windows**, hit the windows button and type cmd. Then start the application Command Prompt. 
+  On **Windows**, hit the windows button and type `cmd`. Then start the application Command Prompt. 
 </details>
 
 This will open a command line. 
