@@ -1,6 +1,6 @@
-Welcome to the Python ACT-R wiki
+# Welcome to the Python ACT-R wiki
 
-Tutorials: step-by-step introductions to using Python ACT-R
+[Tutorials](PythonACTRTutorials): step-by-step introductions to using Python ACT-R
 
 Reference Guide: A user's manual for the Python ACT-R code
 
