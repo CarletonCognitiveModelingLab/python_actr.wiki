@@ -4,6 +4,10 @@
 https://sites.google.com/view/ccmr
 
 ## Installing Python ACT-R on Your Computer
+First you have to have Python3 installed, then you will install Python ACT-R.
+
+### Installing Python3 on Your Computer
+
 
 Install Python on your system (Python is a programming language). Make sure it's Python 3. 
 Here is a link to instructions on how to install Python: https://realpython.com/installing-python/
@@ -36,6 +40,7 @@ See instructions here [https://opensource.com/article/19/5/python-3-default-mac]
 ***
 </details>
 
+### Installing Python ACT-R on Your Computer
 
 Once Python 3 is installed, go to a command line. 
 
