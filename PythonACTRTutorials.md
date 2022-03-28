@@ -3,7 +3,7 @@
 ## Running Python ACT-R with Google Colab (work in progress)
 https://sites.google.com/view/ccmr
 
-## Installing Python ACT-R on Your Computer
+## Installing Python3 and Python ACT-R on Your Computer
 First you have to have Python3 installed, then you will install Python ACT-R.
 
 ### Installing Python3 on Your Computer
@@ -35,7 +35,7 @@ Here is a link to instructions on how to install Python: https://realpython.com/
 The type 'python3 --version' and you should have some version of Python 3 returned.
 
 Now you're going to want to make Python3 your default python when you use the 'python' command. 
-See instructions here [https://opensource.com/article/19/5/python-3-default-mac]
+See instructions here https://opensource.com/article/19/5/python-3-default-mac
 
 ***
 </details>
