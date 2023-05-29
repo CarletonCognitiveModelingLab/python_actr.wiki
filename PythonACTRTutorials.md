@@ -48,40 +48,6 @@ See instructions here https://opensource.com/article/19/5/python-3-default-mac
 </details>
 
 
-## Python ACT-R on Your Computer
-First you have to have Python3 installed, then you will install Python ACT-R.
-
-### Installing Python3 on Your Computer
-Here is a link to instructions on how to install Python: https://realpython.com/installing-python/
-
-<details>
-  <summary>Installing Python on Windows</summary>
-  
-  On Windows you can check to see if you have the right version or Python by going to the command prompt and typing 'python --version'. See below for how to get a windows command prompt.
-
-  If the version is 2, you should upgrade to version 3. 
-
-  If you go to the Python Windows download page, you can install the windows installer. You might have to restart the computer to get it to take. 
-***
-</details>
-
-<details>
-  <summary>Installing Python on a Mac</summary>
-  
-  You can check to see if you have the right version or Python by going to the terminal (command-space; type 'terminal'; hit enter) and typing 'python --version'. See below for how to get a windows command prompt.
-
-  If the version is 2, you should upgrade to version 3. 
-
-  If you go to the Python Mac download page, you can install the Mac installer. You might have to restart the computer to get it to take. 
-
-The type 'python3 --version' and you should have some version of Python 3 returned.
-
-Now you're going to want to make Python3 your default python when you use the 'python' command. 
-See instructions here https://opensource.com/article/19/5/python-3-default-mac
-
-***
-</details>
-
 ### Installing Python ACT-R on Your Computer
 
 Once Python 3 is installed, go to a command line. 
