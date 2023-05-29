@@ -3,11 +3,7 @@
 ## Running Python ACT-R with Google Colab (work in progress)
 https://sites.google.com/view/ccmr
 
-## Installing Python3 and Python ACT-R on Your Computer
-First you have to have Python3 installed, then you will install Python ACT-R.
-
-### Installing Python3 on Your Computer
-
+## Check to see if you have Python3 installed on your machine
 To check to see if you already have Python ACT-R on your computer, search for this file: imaginal.py
 If it's there, you probably already have it installed. (To search for a file, on Windows hit the windows key, and on Mac hold down the command key and hit space. Then, type whatever filename you're searching for.)
 
@@ -15,7 +11,16 @@ Install Python on your system (Python is a programming language). Make sure it's
 ```
 python3 --version
 ```
-If it returns some version of Python 3, such as Python 3.9.1, then you already have the right version of Python installed on your machine. 
+If it returns some version of Python 3, such as Python 3.9.1, then you already have the right version of Python installed on your machine, and you can skip to the installing Python ACT-R part.
+
+## Installing Python3 on your machine.
+
+## Python ACT-R on Your Computer
+First you have to have Python3 installed, then you will install Python ACT-R.
+
+### Installing Python3 on Your Computer
+
+ 
 Here is a link to instructions on how to install Python: https://realpython.com/installing-python/
 
 <details>
