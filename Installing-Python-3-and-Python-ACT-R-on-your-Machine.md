@@ -11,7 +11,7 @@ Install Python on your system (Python is a programming language). Make sure it's
 ```
 python3 --version
 ```
-If it returns some version of Python 3, such as Python 3.9.1, then you already have the right version of Python installed on your machine, and you can skip to the installing Python ACT-R part.
+If it returns some version of Python 3, such as Python 3.9.1, then you already have the right version of Python installed on your machine, and you can skip to the installing Python ACT-R part. Please note that this version of Python ACT-R does not run on Python 3.11 or higher.
 
 ## Installing Python3 on your machine.
 
