@@ -15,7 +15,7 @@ If it returns some version of Python 3, such as Python 3.9.1, then you already h
 
 ## Installing Python3 on your machine.
 
-
+There are two ways to do it. If you're an experienced programmer, use the pip instruction below. Else you can direct download, which will be described after. 
  
 Here is a link to instructions on how to install Python: https://realpython.com/installing-python/
 
@@ -75,3 +75,11 @@ This will open a command line.
 Type `pip python_actr`
 
 If that doesn't work, try `pip3 python_actr`
+
+If you want to use the direct download, go to the main repository page at 
+https://github.com/CarletonCognitiveModelingLab/python_actr
+
+Go to the green "code" button and click the dropdown menu. Select Download Zip. 
+Save the zip file somewhere. You might want to put it in your programming folder or something, but it can work on the desktop, too. 
+
+Double-click the zip file to unzip it. Then drag the original zip file to the trash. 
