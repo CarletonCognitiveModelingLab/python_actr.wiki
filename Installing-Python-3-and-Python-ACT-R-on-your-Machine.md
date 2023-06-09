@@ -7,7 +7,7 @@ https://sites.google.com/view/ccmr
 To check to see if you already have Python ACT-R on your computer, search for this file: imaginal.py
 If it's there, you probably already have it installed. (To search for a file, on Windows hit the windows key, and on Mac hold down the command key and hit space. Then, type whatever filename you're searching for.)
 
-Install Python on your system (Python is a programming language). Make sure it's Python 3. To do that, type
+Install Python on your system (Python is a programming language). Make sure it's Python 3. To do that, go to the command line ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)) and type
 ```
 python3 --version
 ```
@@ -22,7 +22,7 @@ Here is a link to instructions on how to install Python: https://realpython.com/
 <details>
   <summary>Installing Python on Windows</summary>
   
-  On Windows you can check to see if you have the right version or Python by going to the command prompt and typing 'python --version'. See below for how to get a windows command prompt.
+  On Windows you can check to see if you have the right version or Python by going to the command prompt ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)) and typing 'python --version'. 
 
   If the version is 2, you should upgrade to version 3. 
 
