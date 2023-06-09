@@ -2,6 +2,11 @@ At this point you should have successfully run the "Hello World!" model in Pytho
 
 In this lesson, we will go over the code in this model so you understand it. If you don't know how to program any Python, that's fine, this tutorial will tell you what you need. If you already know Python, please understand that in Python ACT-R many normal Python functions have been redefined, so things might not always work the way you are used to. 
 
+You should have already downloaded the code, but if not, here it is: 
+
+[Hello World! Python ACT-R code](https://github.com/CarletonCognitiveModelingLab/python_actr/blob/847b8967b2bee988dad5a98a3463c098fe366fdf/python_actr/tutorial_code/hello_world.py#L9)
+
+
 # The First Line
 Let's look at line 1.
 ```
