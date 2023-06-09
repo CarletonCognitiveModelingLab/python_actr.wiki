@@ -27,7 +27,8 @@ Here is a link to instructions on how to install Python: https://realpython.com/
   
   On Windows you can check to see if you have the right version or Python by going to the command prompt ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)) and typing 
 ```
-python --version'. 
+python --version
+``` 
 
   If the version is 2, you should upgrade to version 3. 
 
