@@ -15,7 +15,12 @@ Idle has two windows. One is the idle command line (a Python command line) and t
 Make sure the focus is on the code window (click it), then hit F5 or use the mouse and go to Run/Run Module. This runs whatever code is in the focus window. 
 
 You should get some output that looks like this: 
-tk
+```
+>>> 
+= RESTART: /Users/JimDavies/Dropbox/Jimmy/code/python-acr-r/examples/hello_world.py
+hello world!
+>>> 
+```
 
 
 Back to the [Tutorials](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials) main page.
