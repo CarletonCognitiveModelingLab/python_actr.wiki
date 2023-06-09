@@ -5,3 +5,4 @@ Next we will download a simple "Hello World!" model to see if Python ACT-R is ru
 Download this code to tk. 
 [Hello World! Python ACT-R code](https://github.com/CarletonCognitiveModelingLab/python_actr/blob/847b8967b2bee988dad5a98a3463c098fe366fdf/python_actr/tutorial_code/hello_world.py#L9)
 
+Back to the [Tutorials](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials) main page.
