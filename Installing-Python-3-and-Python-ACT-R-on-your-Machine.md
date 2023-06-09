@@ -91,3 +91,5 @@ Now you're going to download the zip file for the CCM Suite. CCM Stands for the 
 Now Python ACT-R should be installed. To make sure it works, we will download a simple "Hello World!" model and run it.
 
 Next: [Running "Hello World!" in Python ACT-R](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Running-%22Hello-World!%22-in-Python-ACT-R)
+
+Back to the [Tutorials](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials) main page.
