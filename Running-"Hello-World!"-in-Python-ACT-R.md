@@ -2,7 +2,8 @@ At this point you should have Python3 and Python ACT-R installed on your machine
 
 Next we will download a simple "Hello World!" model to see if Python ACT-R is running properly. 
 
-Download this code to tk. 
+If you do not already have a folder for models, you might want to make one now. 
+Download this code to it: 
 [Hello World! Python ACT-R code](https://github.com/CarletonCognitiveModelingLab/python_actr/blob/847b8967b2bee988dad5a98a3463c098fe366fdf/python_actr/tutorial_code/hello_world.py#L9)
 
 Now that you have it downloaded, you need to run it. Go to your code editor and open it. If you don't have a code editor that you already use, you can use "idle," which is the code editor that comes with Python. This tutorial will assume you are using idle.
