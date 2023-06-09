@@ -2,7 +2,7 @@ At this point you should have successfully run the "Hello World!" model in Pytho
 
 In this lesson, we will go over the code in this model so you understand it. If you don't know how to program any Python, that's fine, this tutorial will tell you what you need. If you already know Python, please understand that in Python ACT-R many normal Python functions have been redefined, so things might not always work the way you are used to. 
 
-#The First Line
+# The First Line
 Let's look at line 1.
 ```
 from python_actr import *              ## Imports the code you need to run Python ACT-R
