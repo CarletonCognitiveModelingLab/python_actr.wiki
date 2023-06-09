@@ -5,4 +5,17 @@ Next we will download a simple "Hello World!" model to see if Python ACT-R is ru
 Download this code to tk. 
 [Hello World! Python ACT-R code](https://github.com/CarletonCognitiveModelingLab/python_actr/blob/847b8967b2bee988dad5a98a3463c098fe366fdf/python_actr/tutorial_code/hello_world.py#L9)
 
+Now that you have it downloaded, you need to run it. Go to your code editor and open it. If you don't have a code editor that you already use, you can use "idle," which is the code editor that comes with Python. This tutorial will assume you are using idle.
+
+Open idle. tk how to open idle.
+Go to file/open.
+Select hellow_world.py
+
+Idle has two windows. One is the idle command line (a Python command line) and there will be at least one other with the code in it. 
+Make sure the focus is on the code window (click it), then hit F5 or use the mouse and go to Run/Run Module. This runs whatever code is in the focus window. 
+
+You should get some output that looks like this: 
+tk
+
+
 Back to the [Tutorials](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials) main page.
