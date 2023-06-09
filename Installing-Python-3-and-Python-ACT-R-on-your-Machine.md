@@ -56,6 +56,9 @@ See instructions here https://opensource.com/article/19/5/python-3-default-mac
 
 
 ### Installing Python ACT-R on Your Computer
+There are two ways to install Python ACT-R on your computer: by using pip and by downloading the code to a directory.
+
+#### Installing Python ACT-R with pip
 
 Once Python 3 is installed, go to a command line ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)). 
 
@@ -68,11 +71,23 @@ If that doesn't work, try
 ```
 pip3 python_actr
 ```
+#### Installing Python ACT-R with a Direct Download
+Make a folder on your hard drive for Python ACT-R. For safe backup, make sure it's in the cloud somewhere, like in your Dropbox folder. 
 
-If you want to use the direct download, go to the main repository page at 
+Go to the github for Python ACT-R.  
+https://github.com/tcstewar/ccmsuite
+or 
 https://github.com/CarletonCognitiveModelingLab/python_actr
+(Jim: Which one is better for the tutorial?)
 
-Go to the green "code" button and click the dropdown menu. Select Download Zip. 
-Save the zip file somewhere. You might want to put it in your programming folder or something, but it can work on the desktop, too. 
+Now you're going to download the zip file for the CCM Suite. CCM Stands for the "Common Cognitive Model."
 
-Double-click the zip file to unzip it. Then drag the original zip file to the trash. 
+1. To do this, click the green “clone or download” button
+2. Select “download zip”
+3. Save it in the Python ACT-R folder you created. It can work on the desktop, too.
+4. Unzip the file (on a mac, Double-click; on Windows, right click and select unzip). A new folder will be created, Called ccmsuite-master.
+5. Drag the original zip file to the trash. 
+
+Now Python ACT-R should be installed. To make sure it works, we will download a simple "Hello World!" model and run it.
+
+[Running "Hello World!" in Python ACT-R](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Running-%22Hello-World!%22-in-Python-ACT-R)
