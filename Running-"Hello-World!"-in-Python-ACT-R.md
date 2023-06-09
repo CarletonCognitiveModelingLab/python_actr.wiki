@@ -27,4 +27,6 @@ If you got that, then congratulations, you have successfully run a simple Python
 
 Now it's time to learn about Python ACT-R and begin the tutorial proper. To do this, we will talk about the code in the hello world model and what it means.
 
+Next: [Understanding the "Hello World!" Model](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Understanding-the-%22Hello-World!%22-Model)
+
 Back to the [Tutorials](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials) main page.
