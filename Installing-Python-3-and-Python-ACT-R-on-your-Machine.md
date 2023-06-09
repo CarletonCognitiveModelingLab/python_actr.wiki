@@ -55,10 +55,10 @@ See instructions here https://opensource.com/article/19/5/python-3-default-mac
 </details>
 
 
-### Installing Python ACT-R on Your Computer
+## Installing Python ACT-R on Your Computer
 There are two ways to install Python ACT-R on your computer: by using pip and by downloading the code to a directory.
 
-#### Installing Python ACT-R with pip
+### Installing Python ACT-R with pip
 
 Once Python 3 is installed, go to a command line ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)). 
 
@@ -71,7 +71,7 @@ If that doesn't work, try
 ```
 pip3 python_actr
 ```
-#### Installing Python ACT-R with a Direct Download
+### Installing Python ACT-R with a Direct Download
 Make a folder on your hard drive for Python ACT-R. For safe backup, make sure it's in the cloud somewhere, like in your Dropbox folder. 
 
 Go to the github for Python ACT-R.  
