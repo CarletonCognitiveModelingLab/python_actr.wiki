@@ -9,7 +9,7 @@ Now that you have it downloaded, you need to run it. Go to your code editor and 
 
 Open idle. tk how to open idle.
 Go to file/open.
-Select hellow_world.py
+Select hello_world.py
 
 Idle has two windows. One is the idle command line (a Python command line) and there will be at least one other with the code in it. 
 Make sure the focus is on the code window (click it), then hit F5 or use the mouse and go to Run/Run Module. This runs whatever code is in the focus window. 
