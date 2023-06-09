@@ -14,7 +14,7 @@ Select hello_world.py
 Idle has two windows. One is the idle command line (a Python command line) and there will be at least one other with the code in it. 
 Make sure the focus is on the code window (click it), then hit F5 or use the mouse and go to Run/Run Module. This runs whatever code is in the focus window. 
 
-You should get some output that looks like this: 
+You should get some output (in the idle command line window) that looks like this: 
 ```
 >>> 
 = RESTART: /Users/JimDavies/Dropbox/Jimmy/code/python-acr-r/examples/hello_world.py
@@ -22,5 +22,8 @@ hello world!
 >>> 
 ```
 
+If you got that, then congratulations, you have successfully run a simple Python ACT-R model, and everything is working. 
+
+Now it's time to learn about Python ACT-R and begin the tutorial proper. To do this, we will talk about the code in the hello world model and what it means.
 
 Back to the [Tutorials](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials) main page.
