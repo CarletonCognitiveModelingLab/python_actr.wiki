@@ -64,12 +64,12 @@ Once Python 3 is installed, go to a command line ([How do I get a command line?]
 
 Type 
 ```
-pip python_actr
+pip install python_actr
 ```
 
 If that doesn't work, try 
 ```
-pip3 python_actr
+pip3 install python_actr
 ```
 ### Installing Python ACT-R with a Direct Download
 Make a folder on your hard drive for Python ACT-R. For safe backup, make sure it's in the cloud somewhere, like in your Dropbox folder. 
