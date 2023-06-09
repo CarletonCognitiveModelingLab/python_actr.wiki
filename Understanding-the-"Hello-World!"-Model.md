@@ -5,14 +5,14 @@ In this lesson, we will go over the code in this model so you understand it. If 
 # The First Line
 Let's look at line 1.
 ```
-from python_actr import *              \#\# Imports the code you need to run Python ACT-R
+from python_actr import *              ## Imports the code you need to run Python ACT-R
 ```
 
 This code goes at the beginning of every model. It tells the Python interpreter that this file is a Python ACT-R model and it should use Python ACT-R to run it. It means "use all of the code from python_actr." The "*" means "everything."
 
 After that you see 
 '''
-## Imports the code you need to run Python ACT-R
+\#\# Imports the code you need to run Python ACT-R
 '''
 This is known as a "comment." it is text that is there to help the programmer/modeller understand the code, but the computer ignores it. When you see a "#", the rest of the line is a comment. 
 
