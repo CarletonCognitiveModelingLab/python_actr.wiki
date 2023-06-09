@@ -22,7 +22,9 @@ Here is a link to instructions on how to install Python: https://realpython.com/
 <details>
   <summary>Installing Python on Windows</summary>
   
-  On Windows you can check to see if you have the right version or Python by going to the command prompt ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)) and typing 'python --version'. 
+  On Windows you can check to see if you have the right version or Python by going to the command prompt ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)) and typing 
+```
+python --version'. 
 
   If the version is 2, you should upgrade to version 3. 
 
@@ -33,13 +35,14 @@ Here is a link to instructions on how to install Python: https://realpython.com/
 <details>
   <summary>Installing Python on a Mac</summary>
   
-  You can check to see if you have the right version or Python by going to the terminal (command-space; type 'terminal'; hit enter) and typing 'python --version'. See below for how to get a windows command prompt.
+You can check to see if you have the right version or Python by going to the terminal (command-space; type 'terminal'; hit enter) and typing 
+```
+python3 --version
+```
 
-  If the version is 2, you should upgrade to version 3. 
+If you only have version 2, you should upgrade to version 3. 
 
-  If you go to the Python Mac download page, you can install the Mac installer. You might have to restart the computer to get it to take. 
-
-The type 'python3 --version' and you should have some version of Python 3 returned.
+If you go to the Python Mac download page, you can install the Mac installer. You might have to restart the computer to get it to take. 
 
 Now you're going to want to make Python3 your default python when you use the 'python' command. 
 See instructions here https://opensource.com/article/19/5/python-3-default-mac
@@ -52,9 +55,15 @@ See instructions here https://opensource.com/article/19/5/python-3-default-mac
 
 Once Python 3 is installed, go to a command line ([How do I get a command line?](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/Get-to-a-Command-Line)). 
 
-Type `pip python_actr`
+Type 
+```
+pip python_actr
+```
 
-If that doesn't work, try `pip3 python_actr`
+If that doesn't work, try 
+```
+pip3 python_actr
+```
 
 If you want to use the direct download, go to the main repository page at 
 https://github.com/CarletonCognitiveModelingLab/python_actr
