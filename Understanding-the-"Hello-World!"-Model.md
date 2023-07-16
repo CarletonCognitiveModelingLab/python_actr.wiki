@@ -24,3 +24,16 @@ This is known as a "comment." it is text that is there to help the programmer/mo
 There is another use for comments, and that is to "comment out" code. That is, while you are debugging you might want to keep a line of code around, but not have it interpreted for now. You put a "#" before it, and it renders that line a comment. 
 
 Because these are different uses of the comment feature, sometimes you will see a single "#" for commenting out code, and "##" for comments that are not code and are there for explanation.
+
+#Lines 3-4
+Lines three and four are these:
+```
+class MyAgent(ACTR):                   ## Each agent will be an instance of the class MyAgent,
+                                       ##    which is a subclass of the class ACTR
+```
+
+Python ACT-R is written with an "object-oriented" programming style. This means there are categories, called classes, and members of those categories, called instances. 
+
+In this case, we are defining a class called "MyAgent" that inherits the properties of something called "ACTR." We won't worry about this "ACTR" parent class. 
+
+On line 13 we will make an instance of this class, called tim. But for now, we are just going to specify what is true for all instances of this class. 
