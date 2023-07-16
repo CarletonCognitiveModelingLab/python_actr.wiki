@@ -89,7 +89,7 @@ Line 11 changes what the goal of the agent is. The goal was to say greet with a 
 
 Note that we redefine focus.set just like we did on line 7. But in this case, we define it as "greeting:stop". Once the focus is no longer "greeting:hello" the hello production will not match and the agent will not do anything (as there is no other production with "greeting:stop" as its left-hand side.)
  
-# line 13
+# Line 13
 Here we actually create our agent, tim. The agent tim is an instance of the class MyAgent, which we defined on line 3. 
 ```
 tim=MyAgent()                          ## Create an instance of MyAgent called tim
