@@ -49,8 +49,43 @@ Here we are defining a new variable called "focus." It is an instance of the obj
 ```
 focus.set('greeting:hello')        ## We set the focus to the task of greeting.
 ```
-Now that "focus" is an instance of a memory buffer, we can take advantage of the methods and attributes defined for all Buffers. An attribute is a piece of data, and a method is a piece of code that can run. In this line, we are setting the attribute "set" to the value "greeting:hello". 
+Now that "focus" is an instance of a memory buffer, we can take advantage of the methods and attributes defined for all Buffers. An attribute is a piece of data, and a method is a piece of code that can run. In this line, we are using the method "set" set the current goal to the value "greeting:hello". 
 
-What is "greeting:hello"? In ACT-R's declarative memory, we have slots and values. For example, a slot might be "name" and the value might be "Corey." A slot is like a variable that can take multiple values. In this case, the slot is "greeting" and the value is "hello." This is our first "chunk." A chunk is described in code by having two symbols with a colon in between. 
+What is "greeting:hello"? In ACT-R's declarative memory, we have slots and values. For example, a slot might be "name" and the value might be "Corey." A slot is like a variable that can take multiple values. In this case, we the slot is "greeting" and the value is "hello." This is our first "chunk." A chunk is described in code by having two symbols with a colon in between. 
 
-This is going to function as a goal for our agent. In other words, the agent has a goal to greet someone, and instead of greeting them with something else, like "how's the rain on the rhubarb?" it will greet with "hello."
+This is going to function as a goal for our agent. In other words, the agent has a goal to greet someone, and instead of greeting them with something else, like "how's the rain on the rhubarb?" it will greet with "hello." The focus buffer will hold the agent's current goal.
+
+# Lines 9-11
+```
+    def hello(focus='greeting:hello'): ## if focus buffer has this thing in it
+        print("hello world!")          ## print something
+        focus.set('greeting:stop')     ## change chunk in focus buffer. Required for it to stop.
+```
+On these lines we define a method for the class. This is how we define "productions" for the production system. A production is a data structure in artificial intelligence that has two parts: a left-hand side and a right-hand side. 
+
+The left-hand side of a production describes the conditions under which the production can possibly "fire." Any production whose left-hand side matches the current state of the environment and memory is said to "match." A production system will fire one of the productions that match. 
+
+When a production fires, it executes the commands of the right-hand side. So a production is an "IF-DO" description, like "if there is peanut butter and you are hungry, eat it."
+
+On line 9 we define the production with the name "hello." Further, we define the left-hand side in the parentheses. 
+
+In this case, the left-hand side, the condition under which the production can match, is 
+```
+focus='greeting:hello'
+```
+Which means that the production will match on the condition that the value of "focus" (defined on line 6) happens to equal "greeting:hello". We set it to be so on line 7, so this production will match.
+
+On lines 10 and 11 we have the right-hand side of the "hello" production, which consists of two commands. 
+
+```
+        print("hello world!")          ## print something
+```
+Line 10 simply outputs the text "hello world!" to the console. This is meant to be a place holder for our agent saying or typing something.
+
+```
+        focus.set('greeting:stop')     ## change chunk in focus buffer. Required for it to stop.
+```
+Line 11 changes what the goal of the agent is. The goal was to say greet with a hello, but now that it has done that, it's time to remove, or "pop" that goal. We do this by replacing it with another goal, to stop.
+
+Note that we redefine focus.set just like we did on line 7. But in this case, we define it as "greeting:stop". Once the focus is no longer "greeting:hello" the hello production will not match and the agent will not do anything (as there is no other production with "greeting:stop" as its left-hand side.)
+ 
