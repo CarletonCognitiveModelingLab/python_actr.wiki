@@ -89,3 +89,20 @@ Line 11 changes what the goal of the agent is. The goal was to say greet with a 
 
 Note that we redefine focus.set just like we did on line 7. But in this case, we define it as "greeting:stop". Once the focus is no longer "greeting:hello" the hello production will not match and the agent will not do anything (as there is no other production with "greeting:stop" as its left-hand side.)
  
+# line 13
+Here we actually create our agent, tim. The agent tim is an instance of the class MyAgent, which we defined on line 3. 
+```
+tim=MyAgent()                          ## Create an instance of MyAgent called tim
+```
+The parentheses are there to take in any additional information that MyAgent might need to create an instance. Because it doesn't need any information, these parentheses are empty. 
+
+# Line 14
+Line 14 takes the agent tim and runs the model.
+```
+tim.run()                              ## Now tim has a focus and something to do, so run tim.
+```
+This is how you make an agent do anything: you activate the run() method. When you do this, Python ACT-R will look at matching productions and fire them until there is nothing left to do.
+
+Next: (coming soon)
+
+Back to the [Tutorials](https://github.com/CarletonCognitiveModelingLab/python_actr/wiki/PythonACTRTutorials) main page.
