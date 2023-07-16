@@ -25,7 +25,7 @@ There is another use for comments, and that is to "comment out" code. That is, w
 
 Because these are different uses of the comment feature, sometimes you will see a single "#" for commenting out code, and "##" for comments that are not code and are there for explanation.
 
-#Lines 3-4
+# Lines 3-4
 Lines three and four are these:
 ```
 class MyAgent(ACTR):                   ## Each agent will be an instance of the class MyAgent,
