@@ -37,3 +37,20 @@ Python ACT-R is written with an "object-oriented" programming style. This means 
 In this case, we are defining a class called "MyAgent" that inherits the properties of something called "ACTR." We won't worry about this "ACTR" parent class. 
 
 On line 13 we will make an instance of this class, called tim. But for now, we are just going to specify what is true for all instances of this class. 
+
+# Line 6
+Line six is
+```
+focus=Buffer()                     ## There is a memory buffer called focus
+```
+Here we are defining a new variable called "focus." It is an instance of the object "Buffer." This means that in the Python ACT-R code there is a class definition of a memory buffer, and we are creating an instance of it for MyAgent (and calling it "focus.")
+
+# Line 7
+```
+focus.set('greeting:hello')        ## We set the focus to the task of greeting.
+```
+Now that "focus" is an instance of a memory buffer, we can take advantage of the methods and attributes defined for all Buffers. An attribute is a piece of data, and a method is a piece of code that can run. In this line, we are setting the attribute "set" to the value "greeting:hello". 
+
+What is "greeting:hello"? In ACT-R's declarative memory, we have slots and values. For example, a slot might be "name" and the value might be "Corey." A slot is like a variable that can take multiple values. In this case, the slot is "greeting" and the value is "hello." This is our first "chunk." A chunk is described in code by having two symbols with a colon in between. 
+
+This is going to function as a goal for our agent. In other words, the agent has a goal to greet someone, and instead of greeting them with something else, like "how's the rain on the rhubarb?" it will greet with "hello."
