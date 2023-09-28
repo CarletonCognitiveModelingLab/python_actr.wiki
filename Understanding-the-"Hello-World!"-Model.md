@@ -17,7 +17,7 @@ This code goes at the beginning of every model. It tells the Python interpreter 
 
 After that you see 
 ```
-\#\# Imports the code you need to run Python ACT-R
+## Imports the code you need to run Python ACT-R
 ```
 This is known as a "comment." it is text that is there to help the programmer/modeller understand the code, but the computer ignores it. When you see a "#", the rest of the line is a comment. 
 
