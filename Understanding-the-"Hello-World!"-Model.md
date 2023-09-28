@@ -16,9 +16,9 @@ from python_actr import *              ## Imports the code you need to run Pytho
 This code goes at the beginning of every model. It tells the Python interpreter that this file is a Python ACT-R model and it should use Python ACT-R to run it. It means "use all of the code from python_actr." The "*" means "everything."
 
 After that you see 
-'''
+```
 \#\# Imports the code you need to run Python ACT-R
-'''
+```
 This is known as a "comment." it is text that is there to help the programmer/modeller understand the code, but the computer ignores it. When you see a "#", the rest of the line is a comment. 
 
 There is another use for comments, and that is to "comment out" code. That is, while you are debugging you might want to keep a line of code around, but not have it interpreted for now. You put a "#" before it, and it renders that line a comment. 
